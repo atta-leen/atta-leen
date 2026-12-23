@@ -1,16 +1,15 @@
-## Hi there 👋
+### Hi there, I'm Leen Atta 👋
 
-<!--
-**atta-leen/atta-leen** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Web & Mobile App Developer | Digital Media Student | AI Enthusiast**
 
-Here are some ideas to get you started:
+- 🔭 I’m currently studying **Digital Media** and exploring **Artificial Intelligence**.
+- 💻 I hold a diploma in **Web & Mobile App Development**.
+- 🌱 Always learning, building, and designing clean user experiences.
+- 🎨 Passionate about graphic design, branding, and visual identity.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🔗 Connect with me
+- 💼 **LinkedIn:** [linkedin.com/in/leen-a-028a00250](https://www.linkedin.com/in/leen-a-028a00250)
+- 🌐 **Links:** [linktr.ee/atta_leen](https://linktr.ee/atta_leen)
+- 📧 **Email:** atta.leenn@gmail.com
